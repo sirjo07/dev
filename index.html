@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0A0A0A">
+  <title>Le Travailleur · Phase 1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="app">
+
+    <header class="header">
+      <span class="header-title">PHASE 1 · LE TRAVAILLEUR</span>
+      <span class="header-meta mono"><span id="age"></span> ans · jour <span id="day"></span></span>
+    </header>
+
+    <section class="card journal" aria-live="polite">
+      <p id="journal-prev" class="journal-prev"></p>
+      <p id="journal-current" class="journal-current"></p>
+    </section>
+
+    <section class="card balance-card">
+      <p class="label">TON ARGENT</p>
+      <p id="cash" class="cash mono"></p>
+      <p class="drain"><span class="drain-dot" aria-hidden="true"></span><span id="drain-text" class="mono"></span></p>
+    </section>
+
+    <div class="work-zone">
+      <div id="floats" class="floats" aria-hidden="true"></div>
+      <button id="work-btn" class="work-btn" type="button">
+        TRAVAILLER
+        <span id="work-gain" class="work-gain mono"></span>
+      </button>
+    </div>
+
+    <section class="card gauge-card">
+      <div class="gauge-head">
+        <span class="gauge-label">Énergie</span>
+        <span id="energy-pct" class="mono muted"></span>
+      </div>
+      <div class="bar"><div id="energy-bar" class="bar-fill energy"></div></div>
+      <p id="tired-warning" class="warning hidden">Épuisé — ton rendement chute</p>
+    </section>
+
+    <section class="card gauge-card">
+      <div class="gauge-head">
+        <span id="goal-label" class="gauge-label"></span>
+        <span id="goal-pct" class="mono muted"></span>
+      </div>
+      <div class="bar"><div id="goal-bar" class="bar-fill goal"></div></div>
+    </section>
+
+    <section class="stats">
+      <div class="card stat">
+        <p class="label">Gagné au total</p>
+        <p id="stat-earned" class="mono stat-value gain"></p>
+      </div>
+      <div class="card stat">
+        <p class="label">Dépensé (vie)</p>
+        <p id="stat-spent" class="mono stat-value loss"></p>
+      </div>
+      <div class="card stat">
+        <p class="label">Journées travaillées</p>
+        <p id="stat-clicks" class="mono stat-value"></p>
+      </div>
+      <div class="card stat">
+        <p class="label">Jours de galère</p>
+        <p id="stat-broke" class="mono stat-value"></p>
+      </div>
+    </section>
+
+    <section id="phase2-card" class="card phase2 hidden">
+      <p class="phase2-title">Phase 2 · L'Épargnant</p>
+      <p class="muted">prochain jalon</p>
+    </section>
+
+    <footer class="footer">
+      <span>prototype · jalon 1</span>
+      <a href="#" id="reset-link">recommencer</a>
+    </footer>
+
+  </main>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
